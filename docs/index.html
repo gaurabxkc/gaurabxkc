@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>gaurabxkc: the game</title>
+<meta name="description" content="A small platformer about the things that annoyed me, and the apps I made because of them.">
+<meta property="og:title" content="gaurabxkc: the game"><meta property="og:image" content="https://gaurabxkc.github.io/gaurabxkc/card.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:#233c4a;color:#eef4f2;font:14px/1.4 ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;transition:background-color 1.6s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:100dvh}
+canvas{display:block;image-rendering:pixelated;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:0}
+#apps{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:0 12px;max-width:1180px}
+#apps a{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:6px;color:#eef4f2;text-decoration:none;opacity:.72;transition:opacity .3s,background-color .3s}
+#apps a:hover,#apps a:focus-visible{opacity:1;background:#ffffff1f;outline:0}#apps a.on{opacity:1;background:color-mix(in srgb,var(--k) 38%,transparent)}
+#apps img{height:26px;image-rendering:pixelated}
+@media (pointer:coarse){body{justify-content:flex-start;gap:14px}#apps{padding-bottom:28px}#apps a{padding:10px 12px}}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" role="img" aria-label="A platform game. Arrow keys to move, space to jump, M for sound, Enter to pause."></canvas>
+<nav id="apps" aria-label="The six apps"></nav>
+<script src="level.js"></script><script src="sim.js"></script><script src="demo.js"></script><script src="art.js"></script><script src="world.js"></script><script src="audio.js"></script><script src="view.js"></script><script src="console.js"></script><script src="main.js"></script>
+</body>
+</html>
